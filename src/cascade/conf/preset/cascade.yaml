@@ -1,0 +1,7 @@
+# @package _global_
+# Cascade preset: inverted blocks with dense stencil convolutions and dense 1x1 maps, SiLU,
+# bf16 inference. `cascade.model.presets.PRESETS` holds its fields.
+decoder:
+  preset: cascade
+  width: 64  # stencil convolution channels C
+  depth: 4

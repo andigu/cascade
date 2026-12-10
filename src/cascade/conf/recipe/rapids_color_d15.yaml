@@ -1,0 +1,28 @@
+# @package _global_
+# Rapids color code d = 15: superdense circuit, SI1000 noise at p = 2.5e-3, 45 rounds,
+# width 128, depth 15.
+defaults:
+  - override /preset: rapids
+  - override /code: color
+  - override /noise: si1000
+
+run_name: rapids_color_d15
+
+code:
+  d: 15
+
+circuit:
+  rounds: 45
+
+curriculum:
+  start: 3.5e-4
+  stage1_steps: 50000
+  stage2_steps: 25000
+  inacc_target: 0.0025
+
+decoder:
+  depth: 15
+  width: 128
+
+train:
+  shots_per_step: 4096

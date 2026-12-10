@@ -1,0 +1,8 @@
+# @package _global_
+# Rapids preset: inverted blocks with Monarch 1x1 maps and depthwise stencil convolutions,
+# leaky ReLU (slope 1/8), integer QAT for the FPGA. `cascade.model.presets.PRESETS` holds its
+# fields.
+decoder:
+  preset: rapids
+  width: 64  # stencil convolution channels C
+  depth: 9

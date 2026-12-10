@@ -1,0 +1,32 @@
+// The modules of the shared library (common/). Read after common_pkg.f and the generated
+// decoder_params_pkg.sv; common_pkg.f gives the order of every list.
+common/bank_ram.sv
+common/delay_line.sv
+common/dsp58_dot3.sv
+common/dw_channel.sv
+common/embedding.sv
+common/folded_layer.sv
+common/fp32_chain_cell.sv
+common/fp32_chain_vec.sv
+common/fp32_dot_chain.sv
+common/fp32_dot_tree.sv
+common/fp32_lut.sv
+common/fp32_macc_hw.sv
+common/fp32_tail.sv
+common/frame_mem.sv
+common/gru_cell.sv
+common/gru_gate_lane.sv
+common/head_core.sv
+common/int_to_fp32.sv
+common/linear_readout.sv
+common/marker_chain.sv
+common/monarch.sv
+common/monarch_serial_core.sv
+common/post_norm.sv
+common/ram_1r1w.sv
+common/requant.sv
+common/round_ctrl.sv
+common/shift_requant.sv
+common/skip_fifo.sv
+common/stream_pipe.sv
+common/systolic_skew.sv

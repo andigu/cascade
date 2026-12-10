@@ -1,0 +1,10 @@
+# @package _global_
+# Rotated surface code of distance d, Z-basis memory.
+code:
+  family: surface
+  d: 5
+  name: surface_d${code.d}
+
+circuit:
+  rounds: ${default_rounds:}  # d; 3 d on the color code
+  schedule: ${oc.select:noise.schedule,null}  # cx, cz or xzzx; null: cx

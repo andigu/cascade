@@ -1,0 +1,26 @@
+# @package _global_
+# Cascade surface code d = 19: depolarizing noise at p = 7.0e-3, 19 rounds, depth 18.
+defaults:
+  - override /preset: cascade
+  - override /code: surface
+  - override /noise: depolarizing
+
+run_name: cascade_surface_d19
+
+code:
+  d: 19
+
+curriculum:
+  start: 1.5e-3
+
+decoder:
+  depth: 18
+
+hardware:
+  devices: 4  # 512 shots per 40 GB GPU
+
+bench:
+  batch_size: 2048  # inference batch of the latency and throughput bench
+
+train:
+  shots_per_step: 2048

@@ -1,0 +1,3 @@
+# Depolarizing noise at physical rate p with a fixed log-normal multiplier per qubit.
+model: inhomogeneous
+p: 5.0e-3

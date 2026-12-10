@@ -1,0 +1,896 @@
+{
+  "surface_compact_d3": {
+    "recipe": "rapids_surface_d3",
+    "design": "surface",
+    "args": [
+      "--split-shuffle",
+      "2",
+      "--three-input-sums",
+      "--round-cycles",
+      "101"
+    ],
+    "chips": {
+      "surface_compact_d3": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.65",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.55"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.65",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.55"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.65",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tb_valid_g_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_compact_d7": {
+    "recipe": "rapids_surface_d7",
+    "design": "surface",
+    "args": [
+      "--split-shuffle",
+      "2",
+      "--three-input-sums",
+      "--round-cycles",
+      "101"
+    ],
+    "chips": {
+      "surface_compact_d7": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.75",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tb_valid_g_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_compact_d11": {
+    "recipe": "rapids_surface_d11",
+    "design": "surface",
+    "args": [
+      "--split-shuffle",
+      "2",
+      "--three-input-sums"
+    ],
+    "chips": {
+      "surface_compact_d11": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.80",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tb_valid_g_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_compact_d15": {
+    "recipe": "rapids_surface_d15",
+    "design": "surface",
+    "args": [
+      "--slr-split",
+      "5,5,3",
+      "--fold-gru",
+      "--split-shuffle",
+      "2",
+      "--three-input-sums"
+    ],
+    "chips": {
+      "surface_compact_d15": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.0"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.0"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_ROUTE_PERIOD": "1.95",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tb_valid_g_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_compact_d19": {
+    "recipe": "rapids_surface_d19",
+    "design": "surface",
+    "args": [
+      "--slr-split",
+      "5,5,4,3",
+      "--fold-gru",
+      "--split-shuffle",
+      "2",
+      "--three-input-sums",
+      "--core-input-fanout",
+      "4",
+      "--interlayer-pipe",
+      "1",
+      "--ilp-after-crossing"
+    ],
+    "chips": {
+      "surface_compact_d19": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.3"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.3"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.36",
+          "CASCADE_UNLOCK_EXTRA": "*layer_valid_tb_q_reg*,*tb_valid_g_reg*,*layer_stream_start_q_reg*,*stream_start_i_reg*,*wa_valid_q_reg*,*tbaddr_valid_bank_q_reg*,*g_history_lane*valid_out_q_reg*,*u_pipe/g_st?2?.g_reg.v_q_reg*,*ctrl_slr_dist_reg*",
+          "CASCADE_FORCE_REPL": "*layer_valid_tb_q_reg*,*tb_valid_g_reg*,*u_tb/tm*_valid_q_reg*,*fs_d_reg*,*u_lb*/adv_shared_q_reg*,*u_lb*/valid_r_reg*,*temporal_valid_q_reg*,*wa_valid_q_reg*,*g_history_lane*valid_out_q_reg*,*u_pipe/g_st?2?.g_reg.v_q_reg*,*ctrl_slr_dist_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_fast_d7": {
+    "recipe": "rapids_surface_d7",
+    "design": "surface",
+    "args": [
+      "--round-cycles",
+      "61",
+      "--sites-per-clock",
+      "2",
+      "--tail-lanes",
+      "4",
+      "--tail-fast-loop",
+      "--split-shuffle",
+      "2",
+      "--three-input-sums"
+    ],
+    "chips": {
+      "surface_fast_d7": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.86",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tb_valid_g_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_fast_d11": {
+    "recipe": "rapids_surface_d11",
+    "design": "surface",
+    "args": [
+      "--slr-split",
+      "3,3,3",
+      "--sites-per-clock",
+      "2",
+      "--tail-lanes",
+      "2",
+      "--tail-fast-loop",
+      "--split-shuffle",
+      "2",
+      "--three-input-sums",
+      "--interlayer-pipe",
+      "1"
+    ],
+    "chips": {
+      "surface_fast_d11": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.65",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.75",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "1.94",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,*tb_valid_g_reg*,*g_history_lane*valid_out_q_reg*,*u_lb*/st_grp_reg*,*u_lb*/st_copy*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_fast_d15": {
+    "recipe": "rapids_surface_d15",
+    "design": "surface",
+    "link_cycles": 116,
+    "args": [
+      "--split",
+      "7",
+      "--slr-split",
+      "3,2,2",
+      "--slr-split-b",
+      "3,2,1",
+      "--sites-per-clock",
+      "2",
+      "--tail-lanes",
+      "1",
+      "--tail-fast-loop",
+      "--tail-ih-fold",
+      "--tail-deq-lanes",
+      "8",
+      "--tail-ro-lanes",
+      "4",
+      "--split-shuffle",
+      "2",
+      "--three-input-sums",
+      "--interlayer-pipe",
+      "1"
+    ],
+    "chips": {
+      "surface_fast_d15_a": {
+        "part": "a",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.0"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.15",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tb_valid_g_reg*,*g_history_lane*valid_out_q_reg*,*u_lb*/st_grp_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      },
+      "surface_fast_d15_b": {
+        "part": "b",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.0"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.1",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_ROUTE_PERIOD": "2.15",
+          "CASCADE_UNLOCK_EXTRA": "*layer_tbpix_q_reg*,*tbaddr_valid_bank_q_reg*,*wa_valid_q_reg*,g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tb_valid_g_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "surface_fast_d19": {
+    "recipe": "rapids_surface_d19",
+    "design": "surface",
+    "link_cycles": 119,
+    "args": [
+      "--split",
+      "9",
+      "--slr-split",
+      "2,2,3,2",
+      "--slr-split-b",
+      "2,2,2,2",
+      "--sites-per-clock",
+      "2",
+      "--tail-lanes",
+      "1",
+      "--tail-fast-loop",
+      "--tail-ih-fold",
+      "--tail-deq-lanes",
+      "8",
+      "--tail-ro-lanes",
+      "4",
+      "--split-shuffle",
+      "2",
+      "--three-input-sums",
+      "--f2-input-reg",
+      "4",
+      "--f1-input-reg",
+      "4",
+      "--interlayer-pipe",
+      "3",
+      "--dw-lut-blocks",
+      "2",
+      "--dw-lut-channels",
+      "24",
+      "--straddle-layers",
+      "2,4",
+      "--site-straddle-layers",
+      "4",
+      "--extra-copies",
+      "--slr-order-b",
+      "down"
+    ],
+    "chips": {
+      "surface_fast_d19_a": {
+        "part": "a",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_ROUTE_PERIOD": "2.2",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_ROUTE_PERIOD": "2.2",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_UNLOCK_EXTRA": "g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tbaddr_valid_bank_q_reg*,*tb_valid_g_reg*,*pd_d_reg*"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_ROUTE_PERIOD": "2.45",
+          "CASCADE_ROUTE_UNCERTAINTY": "0.3",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0",
+          "CASCADE_UNLOCK_EXTRA": "g_link_in.u_link_rx/g_st?1?.g_reg.v_q_reg*,*tbaddr_valid_bank_q_reg*,*tb_valid_g_reg*,*pd_d_reg*",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      },
+      "surface_fast_d19_b": {
+        "part": "b",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_ROUTE_PERIOD": "2.2",
+          "CASCADE_PLACE_UNCERTAINTY": "1.0"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_ROUTE_PERIOD": "2.45",
+          "CASCADE_PLACE_UNCERTAINTY": "1.4",
+          "CASCADE_UNLOCK_EXTRA": "g_link_in.u_link_rx/g_st?1?.g_reg.v_q*,*tbaddr_valid_bank_q*,*tb_valid_g_reg*,*pd_d_reg*"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.6",
+          "CASCADE_ROUTE_PERIOD": "2.45",
+          "CASCADE_ROUTE_UNCERTAINTY": "0.3",
+          "CASCADE_PLACE_UNCERTAINTY": "1.4",
+          "CASCADE_UNLOCK_EXTRA": "g_link_in.u_link_rx/g_st?1?.g_reg.v_q*,*tbaddr_valid_bank_q*,*tb_valid_g_reg*,*pd_d_reg*",
+          "CASCADE_PLACED_PHYSOPT": "place"
+        }
+      }
+    }
+  },
+  "color_compact_d3": {
+    "recipe": "rapids_color_d3",
+    "design": "color",
+    "args": [
+      "--round-cycles",
+      "70",
+      "--tail-engines",
+      "1",
+      "--tail-lanes",
+      "8"
+    ],
+    "chips": {
+      "color_compact_d3": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.7",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.67",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.67",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "color_compact_d7": {
+    "recipe": "rapids_color_d7",
+    "design": "color",
+    "args": [
+      "--round-cycles",
+      "73",
+      "--head-fold",
+      "2",
+      "--tail-engines",
+      "1",
+      "--tail-lanes",
+      "8"
+    ],
+    "chips": {
+      "color_compact_d7": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.7",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.7",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.7",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_ROUTE_UNCERTAINTY": "0.05",
+          "CASCADE_POST_ROUTE_PHYSOPT": "always"
+        }
+      }
+    }
+  },
+  "color_compact_d11": {
+    "recipe": "rapids_color_d11",
+    "design": "color",
+    "args": [
+      "--round-cycles",
+      "180",
+      "--head-binary-sel",
+      "--tail-engines",
+      "1",
+      "--tail-lanes",
+      "1"
+    ],
+    "chips": {
+      "color_compact_d11": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.7",
+          "CASCADE_PLACE_UNCERTAINTY": "0.8"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.7",
+          "CASCADE_PLACE_UNCERTAINTY": "0.8"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.6",
+          "CASCADE_ROUTE_PERIOD": "1.72",
+          "CASCADE_PLACE_UNCERTAINTY": "0.8",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "color_compact_d15": {
+    "recipe": "rapids_color_d15",
+    "design": "color",
+    "args": [
+      "--slr-split",
+      "5,4,4,2",
+      "--round-cycles",
+      "336",
+      "--head-binary-sel",
+      "--tail-engines",
+      "1",
+      "--tail-lanes",
+      "1"
+    ],
+    "chips": {
+      "color_compact_d15": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "color_fast_d3": {
+    "recipe": "rapids_color_d3",
+    "design": "color",
+    "args": [
+      "--ii",
+      "1",
+      "--tail-fast-loop",
+      "--round-cycles",
+      "56",
+      "--tail-engines",
+      "1",
+      "--tail-lanes",
+      "8"
+    ],
+    "chips": {
+      "color_fast_d3": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.85",
+          "CASCADE_ROUTE_PERIOD": "1.95",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.85",
+          "CASCADE_ROUTE_PERIOD": "1.95",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.85",
+          "CASCADE_ROUTE_PERIOD": "1.71",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "color_fast_d7": {
+    "recipe": "rapids_color_d7",
+    "design": "color",
+    "args": [
+      "--ii",
+      "1",
+      "--tail-fast-loop",
+      "--round-cycles",
+      "56",
+      "--head-fold",
+      "2",
+      "--tail-engines",
+      "2",
+      "--tail-lanes",
+      "8"
+    ],
+    "chips": {
+      "color_fast_d7": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.85",
+          "CASCADE_ROUTE_PERIOD": "1.95",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.85",
+          "CASCADE_ROUTE_PERIOD": "1.95",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.85",
+          "CASCADE_ROUTE_PERIOD": "1.92",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "color_fast_d11": {
+    "recipe": "rapids_color_d11",
+    "design": "color",
+    "args": [
+      "--ii",
+      "1",
+      "--slr-split",
+      "3,3,3,2",
+      "--round-cycles",
+      "74",
+      "--head-fold",
+      "2",
+      "--tail-engines",
+      "2",
+      "--tail-lanes",
+      "4"
+    ],
+    "chips": {
+      "color_fast_d11": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.7",
+          "CASCADE_ROUTE_PERIOD": "1.8",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.7",
+          "CASCADE_ROUTE_PERIOD": "1.8",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.7",
+          "CASCADE_ROUTE_PERIOD": "1.8",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "color_fast_d15_chip1": {
+    "recipe": "rapids_color_d15",
+    "design": "color",
+    "link_cycles": 117,
+    "args": [
+      "--ii",
+      "1",
+      "--round-cycles",
+      "85",
+      "--tail-ih-on-p",
+      "--split",
+      "8",
+      "--slr-split",
+      "2,2,2,2",
+      "--slr-split-b",
+      "2,2,2,1",
+      "--tail-engines",
+      "3",
+      "--tail-lanes",
+      "2"
+    ],
+    "chips": {
+      "color_fast_d15_a": {
+        "part": "a",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "1.85",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "color_fast_d15_chip2": {
+    "recipe": "rapids_color_d15",
+    "design": "color",
+    "link_cycles": 117,
+    "args": [
+      "--ii",
+      "1",
+      "--round-cycles",
+      "85",
+      "--tail-ih-on-p",
+      "--split",
+      "8",
+      "--slr-split",
+      "2,2,2,2",
+      "--slr-split-b",
+      "2,2,2,1",
+      "--tail-opnd-reg",
+      "--tail-engines",
+      "3",
+      "--tail-lanes",
+      "2"
+    ],
+    "chips": {
+      "color_fast_d15_b": {
+        "part": "b",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.0",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "1.8",
+          "CASCADE_ROUTE_PERIOD": "2.05",
+          "CASCADE_PLACE_UNCERTAINTY": "0.5",
+          "CASCADE_POST_ROUTE_PHYSOPT": "failing"
+        }
+      }
+    }
+  },
+  "bb144_w32nb4": {
+    "recipe": "rapids_bb144",
+    "design": "bb",
+    "args": [
+      "--round-cycles",
+      "144",
+      "--slr-split",
+      "9,8",
+      "--slr-order",
+      "down"
+    ],
+    "chips": {
+      "bb_w32": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_OPT_DESIGN": "1"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.07",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_ROUTE_UNCERTAINTY": "0"
+        }
+      }
+    }
+  },
+  "bb144_w64nb8": {
+    "recipe": "rapids_bb144",
+    "overrides": [
+      "decoder.width=64",
+      "decoder.monarch_blocks=8",
+      "run_name=rapids_bb144_w64"
+    ],
+    "design": "bb",
+    "args": [
+      "--round-cycles",
+      "144",
+      "--slr-split",
+      "6,6,5",
+      "--slr-order",
+      "down"
+    ],
+    "chips": {
+      "bb_w64": {
+        "part": null,
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_OPT_DESIGN": "1"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.20",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_ROUTE_UNCERTAINTY": "0",
+          "CASCADE_PLACED_PHYSOPT": "route"
+        }
+      }
+    }
+  },
+  "bb144_w128nb8_split2": {
+    "recipe": "rapids_bb144",
+    "overrides": [
+      "decoder.width=128",
+      "decoder.monarch_blocks=8",
+      "run_name=rapids_bb144_w128"
+    ],
+    "design": "bb",
+    "link_cycles": 105,
+    "args": [
+      "--round-cycles",
+      "144",
+      "--split",
+      "10",
+      "--dw-pad",
+      "1",
+      "--slr-split",
+      "2,2,2,4",
+      "--slr-order",
+      "down",
+      "--slr-split-b",
+      "2,2,3,0",
+      "--slr-order-b",
+      "down",
+      "--sll-spread-b",
+      "4"
+    ],
+    "chips": {
+      "bb_w128_a": {
+        "part": "a",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_OPT_DESIGN": "1"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.30",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_ROUTE_UNCERTAINTY": "0"
+        }
+      },
+      "bb_w128_b": {
+        "part": "b",
+        "synth": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3"
+        },
+        "place": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.3",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_OPT_DESIGN": "1"
+        },
+        "route": {
+          "CASCADE_SYNTH_PERIOD": "2.5",
+          "CASCADE_ROUTE_PERIOD": "2.30",
+          "CASCADE_PLACE_UNCERTAINTY": "0.3",
+          "CASCADE_ROUTE_UNCERTAINTY": "0"
+        }
+      }
+    }
+  }
+}

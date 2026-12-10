@@ -1,0 +1,30 @@
+# @package _global_
+# Rapids [[144, 12, 12]] BB code: depolarizing noise at p = 4.0e-3, 36 rounds, width 32, depth 8.
+defaults:
+  - override /preset: rapids
+  - override /code: bb
+  - override /noise: depolarizing
+
+run_name: rapids_bb144
+
+code:
+  name: bb144
+
+circuit:
+  rounds: 36
+
+noise:
+  p: 4.0e-3
+
+curriculum:
+  start: 1.5e-3
+  stage2_steps: 5000
+
+decoder:
+  width: 32
+  depth: 8
+  monarch_blocks: 4
+
+train:
+  shots_per_step: 1024
+  init_scale_shots: 64  # bounds the memory of the calibration pass

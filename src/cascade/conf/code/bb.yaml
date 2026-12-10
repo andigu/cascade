@@ -1,0 +1,9 @@
+# @package _global_
+# Bivariate bicycle code (bb72, bb144 or bb288) with the depth-8 schedule, Z-basis memory.
+code:
+  family: bb
+  name: bb72
+
+circuit:
+  rounds: ${default_rounds:}  # d; 3 d on the color code
+  schedule: null

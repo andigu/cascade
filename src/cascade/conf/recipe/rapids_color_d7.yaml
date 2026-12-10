@@ -1,0 +1,22 @@
+# @package _global_
+# Rapids color code d = 7: superdense circuit, SI1000 noise at p = 2.5e-3, 21 rounds,
+# width 40, depth 7.
+defaults:
+  - override /preset: rapids
+  - override /code: color
+  - override /noise: si1000
+
+run_name: rapids_color_d7
+
+code:
+  d: 7
+
+circuit:
+  rounds: 21
+
+decoder:
+  depth: 7
+  width: 40
+
+train:
+  shots_per_step: 4096

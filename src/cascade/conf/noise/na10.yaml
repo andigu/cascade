@@ -1,0 +1,5 @@
+# Neutral-atom noise at physical rate p (the total CZ error). The model needs a CZ circuit, so
+# the surface code takes `schedule` as its default circuit schedule.
+model: na10
+p: 5.0e-3
+schedule: cz

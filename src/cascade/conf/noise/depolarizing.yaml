@@ -1,0 +1,3 @@
+# Depolarizing noise at physical rate p.
+model: depolarizing
+p: 7.0e-3

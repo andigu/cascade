@@ -1,0 +1,76 @@
+[project]
+name = "cascade"
+version = "1.0.0"
+description = "Fast, accurate neural decoders for quantum error correction."
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Andi Gu" },
+    { name = "J. Pablo Bonilla Ataides" },
+    { name = "Chenyang Jin" },
+    { name = "Mikhail D. Lukin" },
+    { name = "Susanne F. Yelin" },
+]
+requires-python = ">=3.12"
+keywords = [
+    "quantum error correction", "neural decoder", "surface code", "color code",
+    "bivariate bicycle code", "FPGA", "PyTorch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "hydra-core>=1.3.2",
+    # The training code uses private Lightning APIs.
+    "lightning~=2.6.0",
+    "numpy>=2.2.6",
+    "omegaconf>=2.3.0",
+    "pymatching>=2.3.0",
+    "sinter>=1.15.0",
+    "stim==1.15.0",
+    "threadpoolctl>=3.6.0",
+    "torch~=2.10.0",
+    "triton~=3.6.0; sys_platform == 'linux'",
+]
+
+[project.urls]
+"Cascade paper" = "https://arxiv.org/abs/2604.08358"
+"Rapids paper" = "https://arxiv.org/abs/2611.26447"
+"FPGA builds" = "https://doi.org/10.5281/zenodo.24360244"
+
+[project.optional-dependencies]
+# The generated FPGA RTL depends on the da4ml version.
+fpga = ["da4ml==0.6.0"]
+baselines = ["beliefmatching>=0.1.1", "relay-bp>=0.2.2", "cupy-cuda12x>=13; sys_platform == 'linux'"]
+wandb = ["wandb>=0.27.0"]
+
+[dependency-groups]
+dev = ["hypothesis>=6.100", "pytest>=9.0", "pytest-xdist>=3.6", "ruff>=0.15"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cascade"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "--strict-markers"
+# The test tiers; docs/guide.md lists their commands and the skips of each. A plain `pytest` runs
+# every test without a tier marker, and the gpu tier, which skips without CUDA. The cosim
+# tier runs only when -m names it (tests/conftest.py).
+markers = [
+    "gpu: needs a CUDA GPU; skips without one (pytest -m gpu)",
+    "cosim: opt-in; needs Verilator 5 and Icarus Verilog (pytest -m cosim)",
+]
+
+[tool.ruff]
+line-length = 100

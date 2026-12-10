@@ -1,0 +1,26 @@
+# @package _global_
+# Cascade bb72 BB code: depolarizing noise at p = 5.5e-3, 6 rounds, depth 10.
+defaults:
+  - override /preset: cascade
+  - override /code: bb
+  - override /noise: depolarizing
+
+run_name: cascade_bb72
+
+noise:
+  p: 5.5e-3
+
+curriculum:
+  start: 1.5e-3
+
+decoder:
+  depth: 10
+
+hardware:
+  devices: 1  # 2048 shots per 40 GB GPU
+
+bench:
+  batch_size: 2048  # inference batch of the latency and throughput bench
+
+train:
+  shots_per_step: 2048

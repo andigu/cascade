@@ -1,0 +1,94 @@
+# Training config. Pick a recipe with `+recipe=NAME`, or combine `preset=`, `code=` and `noise=`.
+# Error rates are physical rates p. Learning rates are absolute.
+defaults:
+  - _self_
+  - preset: cascade
+  - code: surface
+  - noise: depolarizing
+
+# The decoder (`cascade.model.presets.DecoderConfig`). The preset group sets preset, width and
+# depth. null takes the preset's value; another value makes an experimental decoder.
+decoder:
+  block: null  # bottleneck or inverted
+  monarch: null  # Monarch 1x1 maps; false = dense
+  groups: null  # stencil conv groups: 1 = dense, -1 = depthwise
+  act: null  # silu or leaky
+  integer: null  # integer QAT and the bit-exact integer export
+  expansion: null  # expanded width = C * expansion; the residual width is C
+  monarch_blocks: null  # null: the largest divisor of C at most sqrt(C)
+  gru_hidden: null  # GRU state size; null: C for cascade, 32 for rapids
+  readout_base: null  # the GRU width at which the readout scale is 1
+
+run_name: ${code.name}
+output_dir: runs/${run_name}
+# "last" resumes from output_dir/checkpoints/last.ckpt if it exists; null starts fresh and
+# refuses an output_dir that holds checkpoints.
+ckpt_path: last
+seed: 0
+
+train:
+  shots_per_step: 256  # split evenly over the devices
+  max_steps: 200000
+  muon_lr: 1.0e-3
+  lion_lr: 2.0e-4  # also the rate of the activation scales
+  weight_decay: 3.0e-3  # Muon and Lion groups; the activation scales take none
+  gradient_clip: 3.0  # global gradient norm; null disables clipping
+  warmup_steps: 1000
+  # Warmup-stable-decay: the rate warms up, holds, then decays linearly over the last
+  # cooldown_frac of max_steps to lr_floor, a fraction of the peak.
+  lr_floor: 0.1
+  cooldown_frac: 0.2
+  precision: bf16-mixed
+  # Deterministic cuDNN and fixed configs for the Triton training kernels; slower. A rerun with
+  # the same seed repeats bit for bit only with compile.enabled=false and train.cuda_graph=false.
+  deterministic: false
+  log_every_n_steps: 100
+  cuda_graph: true  # replay the forward, backward and update as CUDA graphs
+  init_scale_shots: null  # shots of the first batch that set the QAT scales; null = all
+
+# Three-stage noise curriculum. Stage 1 holds p = start; stage 2 steps p up to noise.p.
+curriculum:
+  enabled: true
+  start: null  # null: 0.3 noise.p
+  stage1_steps: 25000
+  inacc_target: 0.02  # stage 1 ends early at this running inaccuracy; null disables it
+  stage2_steps: 1000
+  levels: 64  # stage 2 rates, evenly spaced from start to noise.p
+
+ema:
+  enabled: true
+  start_step: 10000
+  decay: 0.9998
+
+val:
+  enabled: false
+  p: []  # one validation stream per rate
+  batch_size: 256  # per device
+  every_n_steps: 5000
+  num_batches: 20
+
+checkpoint:
+  every_minutes: 30
+
+compile:
+  enabled: true
+  coordinate_descent_tuning: true
+  combo_kernels: true
+
+hardware:
+  accelerator: auto  # CUDA when present, else the CPU
+  devices: auto
+  num_nodes: 1
+  strategy: auto
+  benchmark: true
+  num_workers: 6  # data workers per device
+  prefetch_factor: 4
+
+wandb:
+  enabled: false  # needs the "wandb" extra
+  project: cascade
+  entity: null
+
+hydra:
+  run:
+    dir: ${output_dir}

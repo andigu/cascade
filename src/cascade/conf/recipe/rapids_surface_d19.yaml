@@ -1,0 +1,32 @@
+# @package _global_
+# Rapids surface code d = 19: XZZX circuit, SI1000 noise at p = 3.0e-3, 57 rounds,
+# width 64, depth 17.
+defaults:
+  - override /preset: rapids
+  - override /code: surface
+  - override /noise: si1000
+
+run_name: rapids_surface_d19
+
+code:
+  d: 19
+
+circuit:
+  rounds: 57
+  schedule: xzzx
+
+noise:
+  p: 3.0e-3
+
+curriculum:
+  start: 2.5e-4
+  stage1_steps: 100000
+  stage2_steps: 5000
+
+decoder:
+  depth: 17
+  width: 64
+  monarch_blocks: 4
+
+train:
+  shots_per_step: 4096

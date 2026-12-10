@@ -1,0 +1,10 @@
+# @package _global_
+# Color code of distance d with superdense syndrome extraction, Z-basis memory.
+code:
+  family: color
+  d: 9
+  name: color_d${code.d}
+
+circuit:
+  rounds: ${default_rounds:}  # d; 3 d on the color code
+  schedule: null

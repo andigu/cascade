@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the papers below."
+title: "Cascade: neural decoders for quantum error correction"
+type: software
+license: MIT
+repository-code: "https://github.com/andigu/cascade"
+authors:
+  - family-names: Gu
+    given-names: Andi
+  - family-names: Bonilla Ataides
+    given-names: J. Pablo
+  - family-names: Jin
+    given-names: Chenyang
+  - family-names: Lukin
+    given-names: Mikhail D.
+  - family-names: Yelin
+    given-names: Susanne F.
+references:
+  - type: article
+    title: "Scalable Neural Decoders for Practical Fault-Tolerant Quantum Computation"
+    authors:
+      - family-names: Gu
+        given-names: Andi
+      - family-names: Bonilla Ataides
+        given-names: J. Pablo
+      - family-names: Lukin
+        given-names: Mikhail D.
+      - family-names: Yelin
+        given-names: Susanne F.
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2604.08358"
+    url: "https://arxiv.org/abs/2604.08358"
+  - type: article
+    title: "Scaling classical hardware for accurate real-time quantum error correction"
+    authors:
+      - family-names: Jin
+        given-names: Chenyang
+      - family-names: Yelin
+        given-names: Susanne F.
+      - family-names: Gu
+        given-names: Andi
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2611.26447"
+    url: "https://arxiv.org/abs/2611.26447"
